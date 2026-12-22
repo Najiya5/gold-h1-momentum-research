@@ -1,0 +1,85 @@
+{
+  "strategy": "XAU/USD H1 momentum (OsMA 5/20/30) + D1 PSAR filter + ATRP gate + 1.5xATR stop + D1 总分析师 1/0.5/0",
+  "primary_definition": "满仓 + 总分析师：lots = floor(权益/(price*100) * dcoef /0.01)*0.01；1 倍名义，不加杠杆",
+  "cost_model": "spread 0.08 USD/oz + stop slippage 0.05 USD/oz; commission 0; no swap; no tax",
+  "sample_2009_2025": {
+    "total_return_pct": 128.91,
+    "cagr_pct": 5.05,
+    "vol_pct": 4.89,
+    "sharpe": 0.84,
+    "sortino": 1.24,
+    "max_drawdown_pct": -12.58,
+    "calmar": 0.4,
+    "pf": 1.23,
+    "trades": 2581,
+    "win_rate_pct": 35.7,
+    "avg_trade_usd": 499.5,
+    "final_equity_usd": 2289141.0,
+    "net_profit_usd": 1289141.0
+  },
+  "sample_2009_2026_07": {
+    "total_return_pct": 169.32,
+    "cagr_pct": 5.89,
+    "vol_pct": 5.0,
+    "sharpe": 0.95,
+    "sortino": 1.43,
+    "max_drawdown_pct": -12.58,
+    "calmar": 0.47,
+    "pf": 1.29,
+    "trades": 2640,
+    "win_rate_pct": 36.0,
+    "avg_trade_usd": 641.4,
+    "final_equity_usd": 2693206.0,
+    "net_profit_usd": 1693206.0
+  },
+  "gold_buy_hold_2009_2025": {
+    "total_return_pct": 368.35,
+    "cagr_pct": 9.62,
+    "vol_pct": 13.78,
+    "sharpe": 0.61,
+    "sortino": 0.85,
+    "max_drawdown_pct": -45.25,
+    "calmar": 0.21,
+    "start": 922.05,
+    "end": 4318.379
+  },
+  "gold_buy_hold_2009_2026_07": {
+    "total_return_pct": 352.32,
+    "cagr_pct": 9.11,
+    "vol_pct": 14.51,
+    "sharpe": 0.56,
+    "sortino": 0.75,
+    "max_drawdown_pct": -45.25,
+    "calmar": 0.2,
+    "start": 922.05,
+    "end": 4170.65
+  },
+  "main_sample_cost_usd": 227819,
+  "extended_sample_cost_usd": 230518,
+  "main_zero_cost": {
+    "total_return_pct": 166.96,
+    "cagr_pct": 6.02,
+    "sharpe": 1.0,
+    "pf": 1.28,
+    "max_drawdown_pct": -11.23
+  },
+  "extended_zero_cost": {
+    "total_return_pct": 214.42,
+    "cagr_pct": 6.84,
+    "sharpe": 1.1,
+    "pf": 1.34,
+    "max_drawdown_pct": -11.23
+  },
+  "time_in_market_pct_2009_2025": 23.3,
+  "avg_notional_exposure_pct_equity_2009_2025": 19.3,
+  "avg_notional_exposure_when_in_pct": 82.8,
+  "max_drawdown_period": {
+    "peak": "2021-06-19 06:00",
+    "trough": "2023-06-20 17:00",
+    "recovery": "2025-01-31 01:00",
+    "to_trough_days": 731,
+    "to_recovery_days": 590,
+    "total_days": 1321,
+    "drawdown_pct": -12.58
+  }
+}
